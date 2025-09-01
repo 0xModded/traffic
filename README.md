@@ -1,7 +1,5 @@
 # Traffic Simulation Demo (SFML)
 
-![Screenshot](screenshot.png)
-
 A simple intersection traffic simulation built with SFML in C++. Includes horizontal and vertical traffic, timed stoplights, realistic car queueing, and adjustable traffic density.
 
 ---
@@ -43,15 +41,10 @@ g++ -std=c++17 traffic.cpp -o traffic.exe -lsfml-graphics -lsfml-window -lsfml-s
 - SFML libraries are distributed under the [zlib/libpng license](https://www.sfml-dev.org/license.php).
 - See LICENSE for details.
 
----
-
-**Screenshot**
-
-![Demo Screenshot](screenshot.png)
 
 ---
 
 **Credit**
-- Simulation by [Your Name].
+- Simulation by josh.
 - Built with [SFML](https://www.sfml-dev.org/).
 
